@@ -1,0 +1,5 @@
+com/hotel/controller/OccupancyController.class
+com/hotel/dto/OccupancyResponse.class
+com/hotel/dto/OccupancyRequest.class
+com/hotel/service/RoomAllocationService.class
+com/hotel/HotelAllocationApplication.class
